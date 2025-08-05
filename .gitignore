@@ -1,0 +1,3 @@
+.venv/
+model/similarity.pkl
+model/movie_list.pkl
